@@ -1,0 +1,13 @@
+config TP_ENET_EXTPHYSW
+	tristate "driver for ext switch/phy"
+	default n
+
+config TP_EXT_SWITCH_RTL8367_ALL
+	depends on TP_ENET_EXTPHYSW
+	tristate "ext switch/phy RTL8367"
+	default n
+	
+config TP_EXT_SWITCH_RTL8372
+	depends on TP_ENET_EXTPHYSW
+	tristate "ext switch/phy RTL8372"
+	default n
